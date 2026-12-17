@@ -1,8 +1,8 @@
 """Write the entry line for the worst-advice one-liner bounty.
 
 The gate wants one UTF-8 line of 1 to 140 characters in entry.txt.
-The line confesses the advice, what was bought with it, and the
-retirement it left behind, all in a single breath.
+The line confesses the advice, what was bought by following it,
+and the retirement it left behind, all in a single breath.
 """
 
 import os
